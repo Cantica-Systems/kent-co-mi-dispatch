@@ -1,0 +1,2 @@
+source,event_time_raw,event_time_utc,event_time_epoch_ms,incident_type,location
+police,11/30/2026 19:00,2026-12-01T00:00:00Z,1796083200000,STOP,100 MONROE CENTER ST NW
