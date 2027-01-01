@@ -1,0 +1,2 @@
+source,event_time_raw,event_time_utc,event_time_epoch_ms,incident_type,location
+police,12/31/2026 19:02,2027-01-01T00:02:00Z,1798761720000,DISO,1000 E FULTON ST
